@@ -1,0 +1,630 @@
+{
+    "benchmark": "MedReg AI Retrieval Evaluation",
+    "timestamp": "2026-12-22T15:07:18.390561+00:00",
+    "top_k": 5,
+    "question_count": 5,
+    "method_count": 2,
+    "evaluation_type": "Exploratory page-level target retrieval",
+    "limitations": [
+        "Small development benchmark.",
+        "Targets derived from prior experiments.",
+        "Page-level matching does not establish passage-level relevance.",
+        "Targets are not exhaustive relevance labels.",
+        "Latency is based on single sequential runs.",
+        "Does not evaluate generated answer accuracy."
+    ],
+    "summary": {
+        "Standard RAG": {
+            "questions": 5,
+            "hit_at_1": 0.6,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "mrr_at_5": 0.8,
+            "mean_target_recall_at_5": 1.0,
+            "mean_framework_accuracy": 1.0,
+            "mean_retrieval_time": 2.004,
+            "total_embedding_tokens": 109
+        },
+        "Hybrid RAG": {
+            "questions": 5,
+            "hit_at_1": 0.8,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "mrr_at_5": 0.9,
+            "mean_target_recall_at_5": 1.0,
+            "mean_framework_accuracy": 1.0,
+            "mean_retrieval_time": 2.167,
+            "total_embedding_tokens": 109
+        }
+    },
+    "records": [
+        {
+            "question_id": "Q01",
+            "question": "What does Annex VIII Rule 11 of the EU MDR state about software used for diagnostic decisions?",
+            "regulation": "EU MDR",
+            "method": "Standard RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU MDR",
+                    "page": 144
+                }
+            ],
+            "retrieval_time": 4.308,
+            "embedding_tokens": 20,
+            "metrics": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 0.5,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 2,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "71f1b6b6d69def53_p4_c1",
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "rank": 2,
+                    "id": "71f1b6b6d69def53_p144_c1",
+                    "regulation": "EU MDR",
+                    "page": 144
+                },
+                {
+                    "rank": 3,
+                    "id": "71f1b6b6d69def53_p106_c4",
+                    "regulation": "EU MDR",
+                    "page": 106
+                },
+                {
+                    "rank": 4,
+                    "id": "71f1b6b6d69def53_p141_c1",
+                    "regulation": "EU MDR",
+                    "page": 141
+                },
+                {
+                    "rank": 5,
+                    "id": "71f1b6b6d69def53_p145_c3",
+                    "regulation": "EU MDR",
+                    "page": 145
+                }
+            ]
+        },
+        {
+            "question_id": "Q01",
+            "question": "What does Annex VIII Rule 11 of the EU MDR state about software used for diagnostic decisions?",
+            "regulation": "EU MDR",
+            "method": "Hybrid RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU MDR",
+                    "page": 144
+                }
+            ],
+            "retrieval_time": 1.012,
+            "embedding_tokens": 20,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "71f1b6b6d69def53_p144_c1",
+                    "regulation": "EU MDR",
+                    "page": 144
+                },
+                {
+                    "rank": 2,
+                    "id": "71f1b6b6d69def53_p4_c1",
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "rank": 3,
+                    "id": "71f1b6b6d69def53_p10_c5",
+                    "regulation": "EU MDR",
+                    "page": 10
+                },
+                {
+                    "rank": 4,
+                    "id": "71f1b6b6d69def53_p158_c2",
+                    "regulation": "EU MDR",
+                    "page": 158
+                },
+                {
+                    "rank": 5,
+                    "id": "71f1b6b6d69def53_p106_c4",
+                    "regulation": "EU MDR",
+                    "page": 106
+                }
+            ]
+        },
+        {
+            "question_id": "Q02",
+            "question": "When does standalone software qualify as a medical device under the EU MDR?",
+            "regulation": "EU MDR",
+            "method": "Standard RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU MDR",
+                    "page": 4
+                }
+            ],
+            "retrieval_time": 0.9,
+            "embedding_tokens": 15,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "71f1b6b6d69def53_p4_c1",
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "rank": 2,
+                    "id": "71f1b6b6d69def53_p14_c1",
+                    "regulation": "EU MDR",
+                    "page": 14
+                },
+                {
+                    "rank": 3,
+                    "id": "71f1b6b6d69def53_p13_c3",
+                    "regulation": "EU MDR",
+                    "page": 13
+                },
+                {
+                    "rank": 4,
+                    "id": "71f1b6b6d69def53_p110_c2",
+                    "regulation": "EU MDR",
+                    "page": 110
+                },
+                {
+                    "rank": 5,
+                    "id": "71f1b6b6d69def53_p163_c2",
+                    "regulation": "EU MDR",
+                    "page": 163
+                }
+            ]
+        },
+        {
+            "question_id": "Q02",
+            "question": "When does standalone software qualify as a medical device under the EU MDR?",
+            "regulation": "EU MDR",
+            "method": "Hybrid RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU MDR",
+                    "page": 4
+                }
+            ],
+            "retrieval_time": 6.839,
+            "embedding_tokens": 15,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "71f1b6b6d69def53_p4_c1",
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "rank": 2,
+                    "id": "71f1b6b6d69def53_p14_c1",
+                    "regulation": "EU MDR",
+                    "page": 14
+                },
+                {
+                    "rank": 3,
+                    "id": "71f1b6b6d69def53_p88_c4",
+                    "regulation": "EU MDR",
+                    "page": 88
+                },
+                {
+                    "rank": 4,
+                    "id": "71f1b6b6d69def53_p13_c3",
+                    "regulation": "EU MDR",
+                    "page": 13
+                },
+                {
+                    "rank": 5,
+                    "id": "71f1b6b6d69def53_p14_c3",
+                    "regulation": "EU MDR",
+                    "page": 14
+                }
+            ]
+        },
+        {
+            "question_id": "Q03",
+            "question": "What are the regulatory requirements for AI-based MRI and CT diagnostic software that provides recommendations which a radiologist can accept or reject?",
+            "regulation": "EU MDR",
+            "method": "Standard RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "regulation": "EU MDR",
+                    "page": 144
+                }
+            ],
+            "retrieval_time": 3.112,
+            "embedding_tokens": 25,
+            "metrics": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 0.5,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 2,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 2,
+                "expected_target_count": 2
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "71f1b6b6d69def53_p100_c3",
+                    "regulation": "EU MDR",
+                    "page": 100
+                },
+                {
+                    "rank": 2,
+                    "id": "71f1b6b6d69def53_p4_c1",
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "rank": 3,
+                    "id": "71f1b6b6d69def53_p144_c1",
+                    "regulation": "EU MDR",
+                    "page": 144
+                },
+                {
+                    "rank": 4,
+                    "id": "71f1b6b6d69def53_p145_c3",
+                    "regulation": "EU MDR",
+                    "page": 145
+                },
+                {
+                    "rank": 5,
+                    "id": "71f1b6b6d69def53_p10_c5",
+                    "regulation": "EU MDR",
+                    "page": 10
+                }
+            ]
+        },
+        {
+            "question_id": "Q03",
+            "question": "What are the regulatory requirements for AI-based MRI and CT diagnostic software that provides recommendations which a radiologist can accept or reject?",
+            "regulation": "EU MDR",
+            "method": "Hybrid RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "regulation": "EU MDR",
+                    "page": 144
+                }
+            ],
+            "retrieval_time": 1.217,
+            "embedding_tokens": 25,
+            "metrics": {
+                "hit_at_1": 0,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 0.5,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 2,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 2,
+                "expected_target_count": 2
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "71f1b6b6d69def53_p100_c3",
+                    "regulation": "EU MDR",
+                    "page": 100
+                },
+                {
+                    "rank": 2,
+                    "id": "71f1b6b6d69def53_p4_c1",
+                    "regulation": "EU MDR",
+                    "page": 4
+                },
+                {
+                    "rank": 3,
+                    "id": "71f1b6b6d69def53_p144_c1",
+                    "regulation": "EU MDR",
+                    "page": 144
+                },
+                {
+                    "rank": 4,
+                    "id": "71f1b6b6d69def53_p122_c1",
+                    "regulation": "EU MDR",
+                    "page": 122
+                },
+                {
+                    "rank": 5,
+                    "id": "71f1b6b6d69def53_p7_c4",
+                    "regulation": "EU MDR",
+                    "page": 7
+                }
+            ]
+        },
+        {
+            "question_id": "Q04",
+            "question": "Under Article 6 of the EU AI Act, when is an AI system covered by Annex I product legislation classified as high-risk?",
+            "regulation": "EU AI Act",
+            "method": "Standard RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU AI Act",
+                    "page": 53
+                }
+            ],
+            "retrieval_time": 0.342,
+            "embedding_tokens": 26,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "bba630444b3278e8_p53_c4",
+                    "regulation": "EU AI Act",
+                    "page": 53
+                },
+                {
+                    "rank": 2,
+                    "id": "bba630444b3278e8_p53_c5",
+                    "regulation": "EU AI Act",
+                    "page": 53
+                },
+                {
+                    "rank": 3,
+                    "id": "bba630444b3278e8_p14_c3",
+                    "regulation": "EU AI Act",
+                    "page": 14
+                },
+                {
+                    "rank": 4,
+                    "id": "bba630444b3278e8_p14_c2",
+                    "regulation": "EU AI Act",
+                    "page": 14
+                },
+                {
+                    "rank": 5,
+                    "id": "bba630444b3278e8_p45_c2",
+                    "regulation": "EU AI Act",
+                    "page": 45
+                }
+            ]
+        },
+        {
+            "question_id": "Q04",
+            "question": "Under Article 6 of the EU AI Act, when is an AI system covered by Annex I product legislation classified as high-risk?",
+            "regulation": "EU AI Act",
+            "method": "Hybrid RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU AI Act",
+                    "page": 53
+                }
+            ],
+            "retrieval_time": 1.346,
+            "embedding_tokens": 26,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "bba630444b3278e8_p53_c4",
+                    "regulation": "EU AI Act",
+                    "page": 53
+                },
+                {
+                    "rank": 2,
+                    "id": "bba630444b3278e8_p45_c2",
+                    "regulation": "EU AI Act",
+                    "page": 45
+                },
+                {
+                    "rank": 3,
+                    "id": "bba630444b3278e8_p107_c5",
+                    "regulation": "EU AI Act",
+                    "page": 107
+                },
+                {
+                    "rank": 4,
+                    "id": "bba630444b3278e8_p53_c5",
+                    "regulation": "EU AI Act",
+                    "page": 53
+                },
+                {
+                    "rank": 5,
+                    "id": "bba630444b3278e8_p56_c1",
+                    "regulation": "EU AI Act",
+                    "page": 56
+                }
+            ]
+        },
+        {
+            "question_id": "Q05",
+            "question": "What data governance requirements apply to training, validation and testing datasets for high-risk AI systems under the EU AI Act?",
+            "regulation": "EU AI Act",
+            "method": "Standard RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU AI Act",
+                    "page": 57
+                }
+            ],
+            "retrieval_time": 1.36,
+            "embedding_tokens": 23,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "bba630444b3278e8_p57_c2",
+                    "regulation": "EU AI Act",
+                    "page": 57
+                },
+                {
+                    "rank": 2,
+                    "id": "bba630444b3278e8_p20_c2",
+                    "regulation": "EU AI Act",
+                    "page": 20
+                },
+                {
+                    "rank": 3,
+                    "id": "bba630444b3278e8_p19_c5",
+                    "regulation": "EU AI Act",
+                    "page": 19
+                },
+                {
+                    "rank": 4,
+                    "id": "bba630444b3278e8_p20_c3",
+                    "regulation": "EU AI Act",
+                    "page": 20
+                },
+                {
+                    "rank": 5,
+                    "id": "bba630444b3278e8_p57_c4",
+                    "regulation": "EU AI Act",
+                    "page": 57
+                }
+            ]
+        },
+        {
+            "question_id": "Q05",
+            "question": "What data governance requirements apply to training, validation and testing datasets for high-risk AI systems under the EU AI Act?",
+            "regulation": "EU AI Act",
+            "method": "Hybrid RAG",
+            "top_k": 5,
+            "targets": [
+                {
+                    "regulation": "EU AI Act",
+                    "page": 57
+                }
+            ],
+            "retrieval_time": 0.42,
+            "embedding_tokens": 23,
+            "metrics": {
+                "hit_at_1": 1,
+                "hit_at_3": 1,
+                "hit_at_5": 1,
+                "reciprocal_rank": 1.0,
+                "target_recall_at_5": 1.0,
+                "first_relevant_rank": 1,
+                "framework_accuracy": 1.0,
+                "retrieved_target_count": 1,
+                "expected_target_count": 1
+            },
+            "retrieved_sources": [
+                {
+                    "rank": 1,
+                    "id": "bba630444b3278e8_p57_c2",
+                    "regulation": "EU AI Act",
+                    "page": 57
+                },
+                {
+                    "rank": 2,
+                    "id": "bba630444b3278e8_p20_c2",
+                    "regulation": "EU AI Act",
+                    "page": 20
+                },
+                {
+                    "rank": 3,
+                    "id": "bba630444b3278e8_p19_c5",
+                    "regulation": "EU AI Act",
+                    "page": 19
+                },
+                {
+                    "rank": 4,
+                    "id": "bba630444b3278e8_p20_c3",
+                    "regulation": "EU AI Act",
+                    "page": 20
+                },
+                {
+                    "rank": 5,
+                    "id": "bba630444b3278e8_p20_c4",
+                    "regulation": "EU AI Act",
+                    "page": 20
+                }
+            ]
+        }
+    ]
+}

@@ -17,6 +17,10 @@ __pycache__/
 # Vector database
 chroma_db/
 
+# Private experiment records
+evaluations/experiments/
+evaluations/experiment_log*.csv
+
 # Operating system files
 .DS_Store
 Thumbs.db
